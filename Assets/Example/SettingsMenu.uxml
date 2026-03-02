@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(82, 0, 0); align-items: center; justify-content: center;">
+        <ui:Label text="Settings not yet implemented" style="color: rgb(255, 255, 255);"/>
+        <ui:Button text="Exit Setings" name="ExitSettings" class="initial-focus" style="margin-top: 50px;"/>
+    </ui:VisualElement>
+</ui:UXML>

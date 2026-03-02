@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; align-items: center; justify-content: center;">
+        <ui:Button text="Button" name="Play" class="initial-focus"/>
+        <ui:Button text="Settings" name="Settings"/>
+        <ui:Button text="Credits" name="Credits"/>
+        <ui:Button text="Exit" name="Exit"/>
+    </ui:VisualElement>
+</ui:UXML>

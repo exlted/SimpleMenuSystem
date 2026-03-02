@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="CreditsMenu" src="project://database/Assets/Example/CreditsMenu.uxml?fileID=9197481963319205126&amp;guid=cdf29bb49e7d15b4184d2290040474e6&amp;type=3#CreditsMenu"/>
+    <ui:Template name="MainMenu" src="project://database/Assets/Example/MainMenu.uxml?fileID=9197481963319205126&amp;guid=1b23d158ce31ee14b958a95d2a9240d9&amp;type=3#MainMenu"/>
+    <ui:Template name="SettingsMenu" src="project://database/Assets/Example/SettingsMenu.uxml?fileID=9197481963319205126&amp;guid=852354bdaf0ca514ca000860858b2fb8&amp;type=3#SettingsMenu"/>
+    <ui:Instance template="MainMenu" name="MainMenu" class="menu_page" style="justify-content: flex-start; align-self: stretch; align-items: center; height: 100%; display: flex;">
+        <AttributeOverrides element-name="Play" text="Play"/>
+    </ui:Instance>
+    <ui:Instance template="CreditsMenu" name="CreditsMenu" class="menu_page" style="display: none; height: 100%;"/>
+    <ui:Instance template="SettingsMenu" name="SettingsMenu" class="menu_page" style="display: none; height: 100%;"/>
+</ui:UXML>
