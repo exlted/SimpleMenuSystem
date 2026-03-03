@@ -1,0 +1,13 @@
+{
+	"name": "com.exlted.simplemenusystem",
+	"displayName": "Simple Menu System",
+	"version": "0.0.1",
+	"unity": "6000.3.9f1",
+	"description": "Minimalist Menu System using the Unity UI Toolkit",
+	"keywords": [
+		"menu",
+		"uitoolkit",
+		"unity"
+	],
+	"category": "Unity"
+}

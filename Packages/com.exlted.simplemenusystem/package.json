@@ -1,0 +1,20 @@
+{
+  "name": "com.exlted.simplemenusystem",
+  "displayName": "Simple Menu System",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "unityRelease": "9f1",
+  "description": "This Simple Menu System is a minimalist menu system utilizing the UI Toolkit for the majority of its functionality while smoothing over any difficulties I had in hooking the UI up to in-game functionality!",
+  "dependencies": {
+    "com.unity.test-framework": "1.6.0",
+    "com.unity.inputsystem": "1.18.0"
+  },
+  "author": {
+    "name": "Benjamin King",
+    "url": "https://github.com/exlted/SimpleMenuSystem",
+    "email": "benk@exlted.com"
+  },
+  "changelogUrl": "https://example.com/changelog.html",
+  "documentationUrl": "https://example.com/",
+  "licensesUrl": "https://example.com/licensing.html"
+}

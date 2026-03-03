@@ -1,0 +1,1 @@
+This Simple Menu System is a minimalist menu system utilizing the UI Toolkit for the majority of its functionality while smoothing over any difficulties I had in hooking the UI up to in-game functionality!
